@@ -14,7 +14,7 @@ const tagOf = i => lang === 'tr' ? i.tag : (i.tag_en || i.tag);
 const flag = c => `<span class="flag"><svg viewBox="0 0 30 20" preserveAspectRatio="xMidYMid slice">${FLAGS[c]}</svg></span>`;
 
 // Fotoğraflarda tabağın boyutu/konumu değişiyor: [yakınlaştırma, yatay %, dikey %] (yoksa 1.34, ortada)
-const CROP = { serpme:[1.15], 'nordik-kahvalti':[1.14], 'sicak-kahvalti':[1.28], granola:[1.36,6], 'omlet-beyaz':[1.27], 'citir-tabak':[1.14], gyoza:[1.28], humus:[1.29,-5], bolognese:[1.36,6], 'burger-rivage':[1.22,-6], 'pizza-sebze':[1.16], bonfile:[1.4], frikadeller:[1.43], 'gunun-baligi':[1.48], somon:[1.39], piccata:[1.31,3], tartar:[1.46], 'pirzola-izgara':[1.29,4], burrata:[1.46], aebleskiver:[1.24,4], profiterol:[1.27,3], 'islak-kek':[1.2], brownie:[1.38,-3], dondurma:[1.64] };
+const CROP = { serpme:[1.15], 'nordik-kahvalti':[1.14], 'sicak-kahvalti':[1.36,-3], granola:[1.36,6], 'omlet-beyaz':[1.27], 'citir-tabak':[1.19,3], gyoza:[1.28], humus:[1.29,-5], bolognese:[1.36,6], 'burger-rivage':[1.22,-6], 'pizza-sebze':[1.16], bonfile:[1.4], frikadeller:[1.43], 'gunun-baligi':[1.66], somon:[1.45,-2], piccata:[1.31,3], tartar:[1.46], 'pirzola-izgara':[1.29,4], burrata:[1.46], aebleskiver:[1.33,4], profiterol:[1.27,3], 'islak-kek':[1.28,3], brownie:[1.43,-1.5], dondurma:[1.76,2] };
 const crop = u => { const c = CROP[(u || '').split('/').pop().replace('.webp', '')]; return c ? ` style="--s:${c[0]};--x:${c[1] || 0}%;--y:${c[2] || 0}%"` : ''; };
 // Yuvarlak tabak görseli: fotoğrafın lacivert zemini kırpılır; üzerine gelince büyür
 const disc = i => i.sm ? `<span class="disc"><img${crop(i.sm)} src="${esc(i.sm)}" data-hd="${esc(i.hd || i.sm)}" alt="" loading="lazy"></span>` : '';
