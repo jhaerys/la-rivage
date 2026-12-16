@@ -1,6 +1,6 @@
 /* Ana sayfa: tabaklar, etkileşimli Kopenhag – Konya rotası, bölüm efektleri */
 const byName = n => ALL.find(i => dec(i.name) === n);
-$$('.plate[data-dish]').forEach(p => { const i = byName(p.dataset.dish); if (i) p.innerHTML = `<span class="disc"><img src="${esc(i.hd || i.sm)}" alt="${esc(i.name)}"></span>`; });
+$$('.plate[data-dish]').forEach(p => { const i = byName(p.dataset.dish); if (i) p.innerHTML = `<span class="disc"><img${crop(i.sm)} src="${esc(i.hd || i.sm)}" alt="${esc(i.name)}"></span>`; });
 
 // Kartlar sırayla dağıtılsın
 const number = () => $$('.deal').forEach(d => [...d.children || []].forEach((c, i) => c.style.setProperty('--i', i)));
@@ -23,7 +23,7 @@ let pos = 0, target = 0, current = -1, auto = true, drag = false, visible = fals
 function paintStop(k) {
   const s = STOPS[k], i = byName(s.dish), card = $('#stopcard');
   $('#stopName').textContent = tr(s.name); $('#stopText').textContent = tr(s.text);
-  if (i) $('#stopPlate').innerHTML = `<span class="disc"><img src="${esc(i.hd || i.sm)}" alt="${esc(i.name)}"></span>`;
+  if (i) $('#stopPlate').innerHTML = `<span class="disc"><img${crop(i.sm)} src="${esc(i.hd || i.sm)}" alt="${esc(i.name)}"></span>`;
   card.classList.remove('swap'); void card.offsetWidth; card.classList.add('swap');
   $$('.stops button').forEach((b, n) => b.classList.toggle('on', n === k));
 }

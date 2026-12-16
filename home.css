@@ -1,6 +1,6 @@
 /* Ana sayfa: editoryal "gel-git" dili. Asimetri, dev harfler, dalga geçişleri, tabaklar */
 .h2-hero{position:relative;min-height:100vh;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:40px;padding:110px 6vw 70px;overflow:hidden;background:linear-gradient(105deg,var(--cream) 62%,var(--navy) 62.1%)}
-.ghost{position:absolute;left:0;right:0;bottom:1vw;text-align:center;white-space:nowrap;font:300 22vw/1 'Cormorant Garamond',serif;color:rgba(127,124,92,.14);pointer-events:none;letter-spacing:.02em;direction:ltr}
+.ghost{position:absolute;left:0;right:0;bottom:-1.6vw;text-align:center;white-space:nowrap;font:300 22vw/1 'Cormorant Garamond',serif;color:rgba(127,124,92,.14);pointer-events:none;letter-spacing:.02em;direction:ltr}
 .h2-text{position:relative}
 .h2-text h1{font-size:clamp(54px,8vw,132px);font-weight:300;font-style:italic;line-height:.98;margin:18px 0 24px;animation:up 1s both}
 .h2-text p{max-width:470px;color:#56636f}.h2-text .btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
@@ -87,3 +87,4 @@
 [dir=rtl] .h2-hero{background:linear-gradient(255deg,var(--cream) 62%,var(--navy) 62.1%)}
 .orbit .plate .disc img{transform:scale(1.18)}
 @media(max-width:980px){[dir=rtl] .h2-hero{background:linear-gradient(var(--cream) 56%,var(--navy) 56.1%)}}
+@media(min-width:981px){.orbit{left:3.5vw}[dir=rtl] .orbit{left:-3.5vw}}
