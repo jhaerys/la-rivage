@@ -1,36 +1,84 @@
 <!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>La Rivage | Café & Restaurant · Konya</title><meta name="description" content="Konya’da À la carte restoran ve kafe: La Rivage. Zarif atmosfer, özenli mutfak, seçkin servis.">
-<meta property="og:title" content="La Rivage | Café & Restaurant · Konya"><meta property="og:description" content="Konya’da À la carte restoran ve kafe: La Rivage. Zarif atmosfer, özenli mutfak, seçkin servis."><meta property="og:type" content="website">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Jost:wght@300;400&family=Noto+Naskh+Arabic:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"La Rivage","servesCuisine":"À la carte","address":{"@type":"PostalAddress","addressLocality":"Konya","addressCountry":"TR"}}</script>
+<title>La Rivage Konya | Cafe &amp; Restaurant · Nordik kahvaltı, bistro ve Cumartesi steak</title>
+<meta name="description" content="Konya’da La Rivage: Danimarka mutfağı, Avrupa bistro klasikleri ve Cumartesi akşamları 30–40 gün dinlendirilmiş steak. Helal sertifikalı etler, alkolsüz mekân.">
+<meta property="og:title" content="La Rivage · İki kıyı, tek masa"><meta property="og:image" content="img/mekan.jpg">
 <link rel="icon" href="img/simge.png">
-</head><body>
-<div class="veil" id="veil"><img src="img/logo-acik.png" alt=""></div><div class="progress" id="prog"></div><canvas class="fx" id="bg"></canvas><canvas class="fx" id="dust"></canvas>
-<header class="nav"><a class="logo" href="index.html"><img src="img/logo.png" alt="La Rivage Café &amp; Restaurant"></a>
-<nav id="menu"><a href="index.html" class="on"><span data-t="Ana Sayfa">Ana Sayfa</span></a><a href="menu.html"><span data-t="Menü">Menü</span></a><a href="hakkimizda.html"><span data-t="Hakkımızda">Hakkımızda</span></a><a href="galeri.html"><span data-t="Galeri">Galeri</span></a><a href="rezervasyon.html"><span data-t="Rezervasyon">Rezervasyon</span></a></nav>
-<div class="nav-r"><div class="lang" id="lang"><button class="lang-btn" id="langBtn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Language"><span class="flag"><svg viewBox="0 0 30 20" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="30" height="20" fill="#E30A17"/><circle cx="11.2" cy="10" r="5" fill="#fff"/><circle cx="12.6" cy="10" r="4" fill="#E30A17"/><polygon fill="#fff" points="16.5,7.8 17.03,9.27 18.59,9.32 17.36,10.28 17.8,11.78 16.5,10.9 15.2,11.78 15.64,10.28 14.41,9.32 15.97,9.27"/></svg></span><span class="lang-code" id="langCode">TR</span><svg class="chev" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></button>
-<ul class="lang-list" id="langList" role="listbox" aria-label="Language"><li role="option" tabindex="-1" data-lang="tr" aria-selected="true"><span class="flag"><svg viewBox="0 0 30 20" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="30" height="20" fill="#E30A17"/><circle cx="11.2" cy="10" r="5" fill="#fff"/><circle cx="12.6" cy="10" r="4" fill="#E30A17"/><polygon fill="#fff" points="16.5,7.8 17.03,9.27 18.59,9.32 17.36,10.28 17.8,11.78 16.5,10.9 15.2,11.78 15.64,10.28 14.41,9.32 15.97,9.27"/></svg></span><span class="nm">Türkçe</span><span class="cd">TR</span></li><li role="option" tabindex="-1" data-lang="en"><span class="flag"><svg viewBox="0 0 30 20" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="30" height="20" fill="#012169"/><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0L30 20M30 0L0 20" stroke="#C8102E" stroke-width="1.6"/><rect x="12" width="6" height="20" fill="#fff"/><rect y="7" width="30" height="6" fill="#fff"/><rect x="13.1" width="3.8" height="20" fill="#C8102E"/><rect y="8.1" width="30" height="3.8" fill="#C8102E"/></svg></span><span class="nm">English</span><span class="cd">EN</span></li><li role="option" tabindex="-1" data-lang="de"><span class="flag"><svg viewBox="0 0 30 20" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="30" height="20" fill="#000"/><rect y="6.67" width="30" height="6.67" fill="#DD0000"/><rect y="13.33" width="30" height="6.67" fill="#FFCE00"/></svg></span><span class="nm">Deutsch</span><span class="cd">DE</span></li><li role="option" tabindex="-1" data-lang="ru"><span class="flag"><svg viewBox="0 0 30 20" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect y="6.67" width="30" height="6.67" fill="#0039A6"/><rect y="13.33" width="30" height="6.67" fill="#D52B1E"/></svg></span><span class="nm">Русский</span><span class="cd">RU</span></li><li role="option" tabindex="-1" data-lang="ar"><span class="flag"><svg viewBox="0 0 30 20" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="30" height="20" fill="#006C35"/><rect x="8" y="6" width="14" height="1.6" rx=".8" fill="#fff"/><rect x="10" y="9" width="10" height="1.4" rx=".7" fill="#fff"/><rect x="7" y="14" width="16" height="1.2" rx=".6" fill="#fff"/></svg></span><span class="nm">العربية</span><span class="cd">AR</span></li><li role="option" tabindex="-1" data-lang="fr"><span class="flag"><svg viewBox="0 0 30 20" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect width="10" height="20" fill="#0055A4"/><rect x="20" width="10" height="20" fill="#EF4135"/></svg></span><span class="nm">Français</span><span class="cd">FR</span></li><li role="option" tabindex="-1" data-lang="da"><span class="flag"><svg viewBox="0 0 30 20" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="30" height="20" fill="#C8102E"/><rect x="9" width="3.4" height="20" fill="#fff"/><rect y="8.3" width="30" height="3.4" fill="#fff"/></svg></span><span class="nm">Dansk</span><span class="cd">DA</span></li><li role="option" tabindex="-1" data-lang="es"><span class="flag"><svg viewBox="0 0 30 20" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="30" height="20" fill="#AA151B"/><rect y="5" width="30" height="10" fill="#F1BF00"/></svg></span><span class="nm">Español</span><span class="cd">ES</span></li><li role="option" tabindex="-1" data-lang="it"><span class="flag"><svg viewBox="0 0 30 20" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect width="10" height="20" fill="#009246"/><rect x="20" width="10" height="20" fill="#CE2B37"/></svg></span><span class="nm">Italiano</span><span class="cd">IT</span></li></ul></div>
-<button class="burger" id="burger" aria-label="Menu"><i></i><i></i></button></div></header>
+<link href="https://fonts.googleapis.com/css2?family=Amiri&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="home.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"La Rivage","servesCuisine":["Danish","European","Turkish"],"acceptsReservations":true,"address":{"@type":"PostalAddress","addressLocality":"Konya","addressCountry":"TR"}}</script>
+</head><body class="home">
+<canvas class="fx" id="fx"></canvas>
+<header class="nav"><a class="logo" href="index.html"><img src="img/logo.png" alt="La Rivage Cafe &amp; Restaurant"></a>
+<nav><a href="menu.html" data-t="menu">Menü</a><a href="#rota" data-t="story">Hikâye</a><a href="#steak" data-t="steakNav">Steak Gecesi</a><a href="#ziyaret" data-t="visit">Ziyaret</a></nav>
+<div class="right"><div class="lang" id="lang"></div><a class="btn fill sm" href="#rezervasyon" data-t="book">Masa Ayırt</a></div></header>
+
+<aside class="rail" id="rail"><a href="#sabah"><i></i><span>09:00</span></a><a href="#ogle"><i></i><span>13:00</span></a><a href="#aksam"><i></i><span>19:00</span></a><a href="#steak"><i></i><span>SAT 20:00</span></a></aside>
+
 <main>
-<section class="hero"><img class="mark parallax" src="img/simge.png" alt=""><div class="inner"><img class="biglogo" src="img/logo.png" alt="La Rivage Café &amp; Restaurant"><p class="sub"><span data-t="Sofrada zarafetin adı · La Rivage">Sofrada zarafetin adı · La Rivage</span></p>
-<div class="btns"><a class="btn fill" href="rezervasyon.html"><span data-t="Rezervasyon">Rezervasyon</span></a><a class="btn" href="menu.html"><span data-t="Menüyü Keşfedin">Menüyü Keşfedin</span></a></div></div><div class="scroll"></div></section>
-<div class="marquee" aria-hidden="true"><div class="track"><div class="grp"><span><span data-t="Café">Café</span></span><span>✦</span><span><span data-t="À la carte">À la carte</span></span><span>✦</span><span><span data-t="Brunch">Brunch</span></span><span>✦</span><span><span data-t="Kahve">Kahve</span></span><span>✦</span><span><span data-t="Tatlı">Tatlı</span></span><span>✦</span><span><span data-t="Özel Davet">Özel Davet</span></span><span>✦</span><span><span data-t="Café">Café</span></span><span>✦</span><span><span data-t="À la carte">À la carte</span></span><span>✦</span><span><span data-t="Brunch">Brunch</span></span><span>✦</span><span><span data-t="Kahve">Kahve</span></span><span>✦</span><span><span data-t="Tatlı">Tatlı</span></span><span>✦</span><span><span data-t="Özel Davet">Özel Davet</span></span><span>✦</span></div><div class="grp"><span><span data-t="Café">Café</span></span><span>✦</span><span><span data-t="À la carte">À la carte</span></span><span>✦</span><span><span data-t="Brunch">Brunch</span></span><span>✦</span><span><span data-t="Kahve">Kahve</span></span><span>✦</span><span><span data-t="Tatlı">Tatlı</span></span><span>✦</span><span><span data-t="Özel Davet">Özel Davet</span></span><span>✦</span><span><span data-t="Café">Café</span></span><span>✦</span><span><span data-t="À la carte">À la carte</span></span><span>✦</span><span><span data-t="Brunch">Brunch</span></span><span>✦</span><span><span data-t="Kahve">Kahve</span></span><span>✦</span><span><span data-t="Tatlı">Tatlı</span></span><span>✦</span><span><span data-t="Özel Davet">Özel Davet</span></span><span>✦</span></div></div></div>
+<section class="h2-hero">
+<span class="ghost" aria-hidden="true">RIVAGE</span>
+<div class="h2-text"><p class="ey">Cafe &amp; Restaurant · Konya</p>
+<h1 data-t="slogan">İki kıyı, tek masa.</h1>
+<p data-t="heroLead">Danimarka mutfağının sadeliği, Avrupa bistrolarının klasikleri ve Anadolu’nun sofrası.</p>
+<div class="btns"><a class="btn fill" href="#rezervasyon" data-t="book">Masa Ayırt</a><a class="btn" href="menu.html" data-t="seeMenu">Menüyü Gör</a></div></div>
+<div class="orbit" id="orbit">
+<svg viewBox="0 0 400 400" aria-hidden="true"><defs><path id="ring" d="M200 200m-182 0a182 182 0 1 1 364 0a182 182 0 1 1-364 0"/></defs><text><textPath href="#ring" textLength="1130">NORDİK KAHVALTI ✦ AVRUPA BİSTROSU ✦ ANADOLU SOFRASI ✦ CUMARTESİ STEAK ✦</textPath></text></svg>
+<figure class="plate" data-dish="Rivage Serpme Kahvaltı"></figure></div>
+</section>
+<div class="trust"><span data-t="halal">Helal sertifikalı etler</span><span data-t="nopork">Domuz ürünü yok</span><span data-t="noalc">Alkol servisi yok</span></div>
 
-<section class="s center reveal"><p class="eyebrow"><span data-t="Hoş geldiniz">Hoş geldiniz</span></p><h2><span data-t="Her ayrıntıda özen">Her ayrıntıda özen</span></h2><div class="rule"></div>
-<p class="lead"><span data-t="La Rivage; sakin bir atmosferde, özenle hazırlanan À la carte lezzetleri ve kusursuz servisi bir araya getirir. Sabah kahvesinden akşam yemeğine, her an özel bir deneyim.">La Rivage; sakin bir atmosferde, özenle hazırlanan À la carte lezzetleri ve kusursuz servisi bir araya getirir. Sabah kahvesinden akşam yemeğine, her an özel bir deneyim.</span></p>
-<div class="three"><div class="card"><div class="ic">I</div><h3><span data-t="Café">Café</span></h3><p><span data-t="Taze kahve, el yapımı tatlılar ve sakin bir mola için zarif bir köşe.">Taze kahve, el yapımı tatlılar ve sakin bir mola için zarif bir köşe.</span></p></div>
-<div class="card"><div class="ic">II</div><h3><span data-t="À la carte">À la carte</span></h3><p><span data-t="Mevsimin en iyi malzemeleriyle, şef tabaklarında sunulan seçkin menü.">Mevsimin en iyi malzemeleriyle, şef tabaklarında sunulan seçkin menü.</span></p></div>
-<div class="card"><div class="ic">III</div><h3><span data-t="Özel Davetler">Özel Davetler</span></h3><p><span data-t="Yıl dönümleri, iş yemekleri ve kutlamalar için size özel masa düzeni.">Yıl dönümleri, iş yemekleri ve kutlamalar için size özel masa düzeni.</span></p></div></div></section>
+<section class="sec route-sec" id="rota"><div class="wrap">
+<p class="ey" data-t="storyEy">İsmimiz bir kıyı</p><h2 data-t="storyH">Kopenhag’dan Konya’ya</h2><p class="lead" data-t="storyP">“Rivage” Fransızcada kıyı demek.</p>
+<div class="map" id="map">
+<svg viewBox="0 0 1000 320" id="routeSvg" role="img" aria-label="Kopenhag – Konya">
+<path class="waves" d="M0 270q50-18 100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0M0 300q50-18 100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0"/>
+<path class="way" id="way" d="M70 70C240 20 300 190 500 150S760 90 930 210"/>
+<path class="done" id="done" d="M70 70C240 20 300 190 500 150S760 90 930 210"/>
+<circle class="pt" cx="70" cy="70" r="7"/><circle class="pt" cx="500" cy="150" r="7"/><circle class="pt" cx="930" cy="210" r="7"/>
+<g id="ship"><circle r="30"/><image href="img/simge-lacivert.png" x="-17" y="-20" width="34" height="39"/></g>
+</svg>
+<div class="stops"><button type="button" data-stop="0" data-t="s1">Kopenhag</button><button type="button" data-stop="0.5" data-t="s2">Avrupa bistroları</button><button type="button" data-stop="1" data-t="s3">Konya</button></div>
+<input type="range" id="slider" min="0" max="1000" value="0" aria-label="Kopenhag – Konya">
+<p class="hint" data-t="routeHint">Amblemi sürükleyin ya da duraklara dokunun.</p>
+</div>
+<div class="stopcard" id="stopcard"><figure class="plate" id="stopPlate"></figure><div><span class="km" id="km">0 km</span><h3 id="stopName"></h3><p id="stopText"></p></div></div>
+</div></section>
 
-<div class="dark"><section class="s split reveal"><div class="ph "><img class="photo" src="img/mekan.jpg" alt="La Rivage salonu" loading="lazy"></div><div><p class="eyebrow"><span data-t="Hikâyemiz">Hikâyemiz</span></p><h2><span data-t="Konya’nın kalbinde, sade bir ihtişam">Konya’nın kalbinde, sade bir ihtişam</span></h2>
-<p><span data-t="İsmini Fransızca “kıyı” anlamına gelen kelimeden alan La Rivage, huzurlu bir sahil sakinliğini şehre taşır. Işık, doku ve lezzet birlikte düşünülür.">İsmini Fransızca “kıyı” anlamına gelen kelimeden alan La Rivage, huzurlu bir sahil sakinliğini şehre taşır. Işık, doku ve lezzet birlikte düşünülür.</span></p><a class="btn" href="hakkimizda.html"><span data-t="Devamı">Devamı</span></a></div></section></div>
+<section class="sec ch c1 morning" id="sabah" data-time="0" data-fx><span class="sun" aria-hidden="true"></span><div class="wrap split"><div class="txt"><span class="time">09:00</span><p class="ey" data-t="morning">Sabah</p><h2 data-t="mH">Nordik kahvaltı ile başlayın</h2><div class="chips" data-chips="kahvalti,omlet,tost,kahve"></div></div>
+<div class="stage"><svg class="steam" viewBox="0 0 100 80" aria-hidden="true"><path d="M30 76C18 60 44 50 30 34S38 12 34 4"/><path d="M50 76C38 60 64 50 50 34S58 12 54 4"/><path d="M70 76C58 60 84 50 70 34S78 12 74 4"/></svg><figure class="plate big" data-dish="Nordik Kahvaltı Tabağı"></figure></div></div></section>
 
-<section class="s center reveal"><p class="eyebrow"><span data-t="Rezervasyon">Rezervasyon</span></p><h2><span data-t="Masanızı ayırtın">Masanızı ayırtın</span></h2><div class="rule"></div>
-<p class="lead"><span data-t="Özel bir akşam ya da sakin bir öğle yemeği için yerinizi önceden ayırtın.">Özel bir akşam ya da sakin bir öğle yemeği için yerinizi önceden ayırtın.</span></p><p style="margin-top:36px"><a class="btn" href="rezervasyon.html"><span data-t="Rezervasyon Yap">Rezervasyon Yap</span></a></p></section></main>
-<footer><a href="index.html"><img src="img/logo-acik.png" alt="La Rivage"></a>
-<div class="links"><a href="index.html"><span data-t="Ana Sayfa">Ana Sayfa</span></a><a href="menu.html"><span data-t="Menü">Menü</span></a><a href="hakkimizda.html"><span data-t="Hakkımızda">Hakkımızda</span></a><a href="galeri.html"><span data-t="Galeri">Galeri</span></a><a href="rezervasyon.html"><span data-t="Rezervasyon">Rezervasyon</span></a></div>
-<p class="copy"><span data-t="© 2026 La Rivage. Tüm hakları saklıdır.">© 2026 La Rivage. Tüm hakları saklıdır.</span></p></footer>
-<div class="lb" id="lb"></div><script src="i18n.js"></script><script src="app.js"></script></body></html>
+<section class="sec ch c2 noon" id="ogle" data-time="1" data-fx><div class="wrap split"><div class="stage duo"><figure class="plate big roll" data-dish="Rivage Burger"></figure><figure class="plate small roll" data-dish="Margherita"></figure></div><div class="txt"><span class="time">13:00</span><p class="ey" data-t="noon">Öğle</p><h2 data-t="nH">Bistro klasikleri</h2><div class="chips" data-chips="ara,makarna,burger,pizza,salata,kase"></div></div></div></section>
+
+<section class="sec ch c3 dark dusk" id="aksam" data-time="2" data-fx><div class="lights" id="lights" aria-hidden="true"></div><div class="wrap split"><div class="txt"><span class="time">19:00</span><p class="ey" data-t="evening">Akşam</p><h2 data-t="eH">Uzun masalar, yavaş akşamlar</h2><div class="chips" data-chips="et,balik,pirzola,tatli,kokteyl"></div></div><figure class="pic curtain"><img src="img/salon.jpg" alt="Akşam salonu" loading="lazy"><figcaption data-t="concept">konsept görsel</figcaption></figure></div></section>
+
+<section class="sec ch c4 dark fire" id="steak" data-time="3" data-fx><div class="embers" id="embers" aria-hidden="true"></div><div class="wrap" style="width:100%"><span class="time">20:00</span><p class="ey" data-t="satNight">Cumartesi Gecesi</p><h2 data-t="sH">30–40 gün dinlendirilmiş steak</h2><p class="sub" data-t="sP">Yalnızca Cumartesi akşamları.</p><div class="cards deal" id="steakCards"></div><a class="btn ember" href="#rezervasyon" id="steakBtn" data-t="book">Masa Ayırt</a></div></section>
+
+<div class="marquee" aria-hidden="true"><div class="track" id="track"></div></div>
+
+<section class="sec light sig" data-fx><div class="wrap"><p class="ey" data-t="menu">Menü</p><h2 data-t="sigH">Rivage imzaları</h2><div class="cards deal" id="sigCards"></div><a class="btn" href="menu.html" data-t="allMenu">Tüm menü</a></div></section>
+
+<section class="sec resv" id="rezervasyon" data-fx><div class="wrap"><p class="ey" data-t="book">Masa Ayırt</p><h2 data-t="resH">Masanız hazır olsun</h2>
+<div class="res"><form id="form">
+<fieldset><legend data-t="occ">Ne için geliyorsunuz?</legend><div class="pick">
+<label><input type="radio" name="occ" value="oMeal" checked><span data-t="oMeal">Yemek</span></label><label><input type="radio" name="occ" value="steakNav"><span data-t="steakNav">Steak Gecesi</span></label><label><input type="radio" name="occ" value="oBday"><span data-t="oBday">Kutlama</span></label></div></fieldset>
+<fieldset><label class="lb" for="date" data-t="date">Tarih</label><input class="fld" type="date" id="date" name="date" required><p class="hint" id="hint"></p></fieldset>
+<fieldset><legend data-t="time">Saat</legend><div class="pick" id="times"></div></fieldset>
+<fieldset><legend data-t="guests">Kişi</legend><div class="pick" id="guests"></div></fieldset>
+<fieldset class="two"><label><span class="lb" data-t="name">Ad Soyad</span><input class="fld" name="name" required autocomplete="name"></label><label><span class="lb" data-t="phone">Telefon</span><input class="fld" name="phone" type="tel" required autocomplete="tel"></label></fieldset>
+<fieldset><label><span class="lb" data-t="note">Notunuz</span><textarea class="fld" name="note" rows="2"></textarea></label></fieldset>
+<fieldset><label><input type="checkbox" required> <span data-t="kvkk">Bilgilerimin rezervasyon amacıyla işlenmesini kabul ediyorum.</span></label></fieldset>
+<button class="btn fill" data-t="send">Talebi Hazırla</button></form>
+<aside class="ticket" id="ticket" aria-live="polite"><img src="img/simge.png" alt=""><h3 data-t="ticket">Rezervasyon talebiniz</h3><dl><dt data-t="name">Ad Soyad</dt><dd id="tName">—</dd><dt data-t="date">Tarih</dt><dd id="tDate">—</dd><dt data-t="time">Saat</dt><dd id="tTime">—</dd><dt data-t="guests">Kişi</dt><dd id="tGuests">—</dd><dt data-t="occ">Konu</dt><dd id="tOcc">—</dd></dl><p class="hint" data-t="demoNote">Demo: talep henüz hiçbir yere gönderilmez.</p></aside>
+</div></div></section>
+</main>
+
+<footer id="ziyaret"><div class="wrap info">
+<div><h3 data-t="addr">Adres</h3><p>Konya<br><span data-t="pending">İşletmeden bilgi bekleniyor</span></p><p><a href="https://www.google.com/maps/search/?api=1&query=La+Rivage+Konya" target="_blank" rel="noopener"><u data-t="map">Haritada ara</u></a></p></div>
+<div><h3 data-t="hours">Saatler</h3><p data-t="pending">İşletmeden bilgi bekleniyor</p><p data-t="sP">Steak: yalnızca Cumartesi akşamları.</p></div>
+<div><h3 data-t="contact">İletişim</h3><p data-t="pending">İşletmeden bilgi bekleniyor</p></div></div>
+<img src="img/logo-acik.png" alt="La Rivage"><small>© 2026 La Rivage</small></footer>
+<div class="mobar"><a href="menu.html" data-t="menu">Menü</a><a href="#rezervasyon" data-t="book">Masa Ayırt</a></div>
+<dialog id="dlg"></dialog>
+<script src="i18n.js"></script><script src="menu-data.js"></script><script src="app.js"></script><script src="home.js"></script>
+</body></html>
