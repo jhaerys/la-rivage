@@ -170,3 +170,6 @@ if (!matchMedia('(prefers-reduced-motion:reduce)').matches) {
     requestAnimationFrame(rain);
   })();
 }
+/* Yedek belirme: gözlemci tetiklenmese de ekrana gelen bölüm mutlaka görünür */
+function reveal() { $$('.rev:not(.in),[data-fx]:not(.in)').forEach(el => { if (el.getBoundingClientRect().top < innerHeight * .85) el.classList.add('in'); }); }
+addEventListener('scroll', reveal, { passive: true }); addEventListener('resize', reveal); addEventListener('load', reveal); reveal();
